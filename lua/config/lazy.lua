@@ -19,6 +19,19 @@ require("lazy").setup({
     -- add LazyVim and import its plugins
     { "LazyVim/LazyVim", import = "lazyvim.plugins" },
     -- import/override with your plugins
+    ---- Languages
+    { import = "lazyvim.plugins.extras.lang.typescript" },
+    { import = "lazyvim.plugins.extras.lang.tailwind" },
+    { import = "lazyvim.plugins.extras.lang.json" },
+    { import = "lazyvim.plugins.extras.lang.yaml" },
+    { import = "lazyvim.plugins.extras.lang.docker" },
+
+    -- Linting
+    { import = "lazyvim.plugins.extras.linting.eslint" },
+
+    -- Utilities
+    { import = "lazyvim.plugins.extras.util.mini-hipatterns" },
+
     { import = "plugins" },
   },
   defaults = {
