@@ -9,6 +9,8 @@ map("n", "<A-3>", "<Cmd>BufferLineGoToBuffer 3<CR>")
 map("n", "<A-4>", "<Cmd>BufferLineGoToBuffer 4<CR>")
 map("n", "<A-5>", "<Cmd>BufferLineGoToBuffer 5<CR>")
 
+map("n", "<A-w>", "<Cmd>Bdelete<CR>")
+
 map("n", "w", "<Plug>CamelCaseMotion_w", { silent = true, noremap = true })
 map("n", "b", "<Plug>CamelCaseMotion_b", { silent = true, noremap = true })
 map("n", "e", "<Plug>CamelCaseMotion_e", { silent = true, noremap = true })
