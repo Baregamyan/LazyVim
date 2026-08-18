@@ -32,6 +32,9 @@ require("lazy").setup({
     -- Utilities
     { import = "lazyvim.plugins.extras.util.mini-hipatterns" },
 
+    -- Formatting
+    { import = "lazyvim.plugins.extras.formatting.prettier" },
+
     { import = "plugins" },
   },
   defaults = {
