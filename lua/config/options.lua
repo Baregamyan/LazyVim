@@ -6,3 +6,7 @@ vim.opt.wrap = true
 vim.opt.linebreak = true
 vim.opt.breakindent = true
 vim.opt.showbreak = "↪ "
+-- Fold fix
+vim.opt.foldmethod = "expr"
+vim.opt.foldexpr = "vim.treesitter.foldexpr()"
+vim.opt.foldlevel = 99 -- open all folds when open file
