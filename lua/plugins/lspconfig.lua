@@ -3,6 +3,11 @@ return {
     "neovim/nvim-lspconfig",
     opts = {
       servers = {
+        emmet_language_server = {
+          init_options = {
+            preferences = { ["output.reverseAttributes"] = true },
+          },
+        },
         vtsls = {
           settings = {
             javascript = {
