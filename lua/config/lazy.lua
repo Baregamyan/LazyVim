@@ -35,6 +35,9 @@ require("lazy").setup({
     -- Formatting
     { import = "lazyvim.plugins.extras.formatting.prettier" },
 
+    -- Markdown
+    { import = "lazyvim.plugins.extras.lang.markdown" },
+
     { import = "plugins" },
   },
   defaults = {
