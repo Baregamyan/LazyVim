@@ -5,7 +5,10 @@ return {
       servers = {
         emmet_language_server = {
           init_options = {
-            preferences = { ["output.reverseAttributes"] = true },
+            preferences = {
+              ["output.reverseAttributes"] = true,
+              ["output.inlineBreak"] = 1,
+            },
           },
         },
         vtsls = {
