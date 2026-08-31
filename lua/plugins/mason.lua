@@ -4,6 +4,7 @@ return {
     opts = {
       ensure_installed = {
         "emmet-language-server",
+        "bash-language-server",
       },
     },
   },
